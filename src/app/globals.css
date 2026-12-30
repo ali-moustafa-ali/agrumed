@@ -42,11 +42,13 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* أرقام لاتينية داخل النصوص العربية تظل مقروءة */
-.nums {
-  font-feature-settings: "tnum";
-  direction: ltr;
-  display: inline-block;
+/* Let grid override the inline default on quote steps and the cart counter. */
+@layer components {
+  .nums {
+    font-feature-settings: "tnum";
+    direction: ltr;
+    display: inline-block;
+  }
 }
 
 .hide-scrollbar::-webkit-scrollbar {
